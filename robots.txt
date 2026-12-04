@@ -7,6 +7,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-User-agent: *
-Allow: /
 Sitemap: https://sakshamsharmanepal.github.io/sakshamsharma/sitemap.xml
