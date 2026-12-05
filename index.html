@@ -4,9 +4,9 @@
   <meta name="google-site-verification" content="LhaDXqRaCGkCnHgi7E17a3oNSMN7iw4YEz7jQy3wQAk" />
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Saksham Sharma (@sakshamsharmanepal) — Cybersecurity Researcher & Developer | Pokhara, Nepal</title>
-  <meta name="description" content="Saksham Sharma (sakshamsharmanepal) is a 16-year-old cybersecurity researcher and developer from Beni-4, Singa, Myagdi, living in Pokhara, Nepal. Focuses on network security, cloud security, open-source AI/LLMs, Linux/Termux, Python, and Android development.">
-  <meta name="keywords" content="sakshamsharmanepal, Saksham Sharma, Saksham Sharma Nepal, sakshamsharmanp, Saksham Sharma Pokhara, Saksham Sharma Myagdi, Cybersecurity Researcher Nepal, Hashnode">
+  <title>Saksham Sharma (@sakshamsharmanepal) — Cybersecurity Researcher &amp; Developer | Pokhara, Nepal</title>
+  <meta name="description" content="Saksham Sharma (sakshamsharmanepal) is a 16-year-old cybersecurity researcher and developer from Beni-4, Singa, Myagdi, living in Pokhara, Nepal. Specializing in network security, cloud security, open-source AI/LLMs, Linux/Termux, Python, and Android development.">
+  <meta name="keywords" content="sakshamsharmanepal, Saksham Sharma, Saksham Sharma Nepal, sakshamsharmanp, Saksham Sharma Pokhara, Saksham Sharma Myagdi, Cybersecurity Researcher Nepal, Open Source AI Nepal">
   <meta name="author" content="Saksham Sharma">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://sakshamsharmanepal.github.io/sakshamsharma/">
@@ -14,7 +14,7 @@
   <!-- Open Graph / LinkedIn / Facebook -->
   <meta property="og:type" content="profile">
   <meta property="og:site_name" content="Saksham Sharma (@sakshamsharmanepal)">
-  <meta property="og:title" content="Saksham Sharma (@sakshamsharmanepal) — Cybersecurity Researcher & Developer">
+  <meta property="og:title" content="Saksham Sharma (@sakshamsharmanepal) — Cybersecurity Researcher &amp; Developer">
   <meta property="og:description" content="16-year-old cybersecurity researcher and developer from Beni-4, Singa, Myagdi, living in Pokhara, Nepal.">
   <meta property="og:url" content="https://sakshamsharmanepal.github.io/sakshamsharma/">
 
@@ -22,15 +22,16 @@
   <meta name="twitter:card" content="summary">
   <meta name="twitter:site" content="@sakshamsharmanp">
   <meta name="twitter:creator" content="@sakshamsharmanp">
-  <meta name="twitter:title" content="Saksham Sharma (@sakshamsharmanepal) — Cybersecurity Researcher & Developer">
+  <meta name="twitter:title" content="Saksham Sharma (@sakshamsharmanepal) — Cybersecurity Researcher &amp; Developer">
   <meta name="twitter:description" content="16-year-old cybersecurity researcher and developer from Beni-4, Singa, Myagdi, living in Pokhara, Nepal.">
 
+  <!-- Valid Schema.org ProfilePage & Person JSON-LD -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ProfilePage",
     "dateCreated": "2026-12-01T00:00:00+05:45",
-    "dateModified": "2026-12-05T01:21:00+05:45",
+    "dateModified": "2026-12-05T07:37:00+05:45",
     "mainEntity": {
       "@type": "Person",
       "@id": "https://sakshamsharmanepal.github.io/sakshamsharma/#person",
@@ -80,89 +81,227 @@
 
   <style>
     :root {
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --text: #0f172a;
-      --muted: #475569;
-      --border: #e2e8f0;
-      --accent: #0284c7;
-      --accent-soft: #f0f9ff;
-      --tag-bg: #f1f5f9;
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-hover: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --border: #1e293b;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+      --accent-border: rgba(56, 189, 248, 0.3);
+      --green: #34d399;
     }
     *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
-      max-width: 820px;
-      margin: 40px auto;
-      padding: 0 20px;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 28px 20px 48px;
       line-height: 1.7;
     }
-    header {
-      background: var(--surface);
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 12px 18px;
+      background: rgba(17, 24, 39, 0.85);
+      backdrop-filter: blur(8px);
       border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 28px;
-      margin-bottom: 20px;
-      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+      border-radius: 14px;
+      margin-bottom: 24px;
     }
-    .eyebrow {
-      display: inline-block;
+    .brand {
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+    .brand span { color: var(--accent); }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 16px; font-size: 0.9rem; }
+    .nav-links a { color: var(--muted); font-weight: 500; }
+    .nav-links a:hover { color: var(--accent); text-decoration: none; }
+
+    header {
+      background: linear-gradient(145deg, #111827 0%, #0f172a 100%);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px;
+      margin-bottom: 22px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    }
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
       background: var(--accent-soft);
       color: var(--accent);
-      border: 1px solid #bae6fd;
-      border-radius: 999px;
-      padding: 3px 10px;
-      font-size: 0.78rem;
-      font-weight: 600;
-      margin-bottom: 10px;
-    }
-    h1 { margin: 0 0 6px; font-size: 2rem; letter-spacing: -0.02em; }
-    .handle { color: var(--accent); font-size: 1rem; font-weight: 500; }
-    .subtitle { margin: 0 0 14px; color: var(--muted); font-size: 1.02rem; }
-    .bio { margin: 0; font-size: 1rem; }
-    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
-    .tag {
-      background: var(--tag-bg);
-      border: 1px solid var(--border);
+      border: 1px solid var(--accent-border);
       border-radius: 999px;
       padding: 4px 12px;
-      font-size: 0.85rem;
-      color: var(--text);
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 14px;
     }
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--green);
+      display: inline-block;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 2.15rem;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+    .handle { color: var(--accent); font-size: 1.05rem; font-weight: 500; }
+    .subtitle { margin: 0 0 16px; color: var(--muted); font-size: 1.02rem; }
+    .bio { margin: 0; font-size: 1rem; color: #e2e8f0; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+    .tag {
+      background: #0f172a;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 13px;
+      font-size: 0.83rem;
+      color: #cbd5e1;
+      font-weight: 500;
+    }
+
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
       gap: 20px;
-      margin-bottom: 20px;
+      margin-bottom: 22px;
     }
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 24px 28px;
-      margin-bottom: 20px;
-      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+      border-radius: 18px;
+      padding: 26px 28px;
+      margin-bottom: 22px;
     }
     .grid .card { margin-bottom: 0; }
-    .card h2 { margin: 0 0 12px; font-size: 1.18rem; }
-    .card h3 { margin: 14px 0 6px; font-size: 0.98rem; color: var(--muted); }
-    ul { margin: 0; padding-left: 20px; }
-    li { margin-bottom: 8px; }
+    .card h2 {
+      margin: 0 0 14px;
+      font-size: 1.18rem;
+      letter-spacing: -0.01em;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .card h3 {
+      margin: 18px 0 8px;
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+    }
+    .card h3:first-of-type { margin-top: 4px; }
+    ul { margin: 0; padding-left: 18px; }
+    li { margin-bottom: 10px; color: #cbd5e1; }
+    li strong { color: var(--text); }
     a { color: var(--accent); text-decoration: none; font-weight: 500; }
     a:hover { text-decoration: underline; }
-    .contact-list { list-style: none; padding-left: 0; margin: 0; }
-    .contact-list li { margin-bottom: 8px; }
-    .links { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border); }
-    footer { text-align: center; color: var(--muted); font-size: 0.88rem; margin-top: 28px; }
+
+    .article-list { list-style: none; padding-left: 0; }
+    .article-list li {
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: #0f172a;
+      margin-bottom: 10px;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .article-list li:hover {
+      border-color: var(--accent-border);
+      background: var(--surface-hover);
+    }
+    .article-meta {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .contact-item {
+      background: #0f172a;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+    .contact-label {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+
+    .social-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    .pill {
+      display: inline-block;
+      padding: 7px 14px;
+      border-radius: 10px;
+      background: #0f172a;
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+    .pill:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 32px;
+    }
   </style>
 </head>
 <body>
+  <nav aria-label="Primary Navigation">
+    <div class="brand">sakshamsharma<span>nepal</span></div>
+    <div class="nav-links">
+      <a href="#focus">Focus</a>
+      <a href="#projects">Projects</a>
+      <a href="#writing">Writing</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
   <header>
-    <span class="eyebrow">Pokhara, Nepal • Security &amp; Development</span>
+    <div class="status-badge">
+      <span class="dot"></span>
+      Pokhara, Nepal • Cybersecurity &amp; Open-Source AI
+    </div>
     <h1>Saksham Sharma <span class="handle">(@sakshamsharmanepal)</span></h1>
-    <p class="subtitle">Cybersecurity Researcher &amp; Developer • Pokhara, Nepal (From Beni-4, Singa, Myagdi)</p>
+    <p class="subtitle">Cybersecurity Researcher &amp; Developer • Pokhara, Nepal (Originally from Beni-4, Singa, Myagdi)</p>
     <p class="bio">
       <strong>Saksham Sharma</strong> (<strong>sakshamsharmanepal</strong>) is a 16-year-old cybersecurity researcher and developer from <strong>Beni-4, Singa, Myagdi</strong>, currently living in <strong>Pokhara, Nepal</strong>. Studying in Class 11, he focuses on <strong>network security</strong>, <strong>cloud security</strong>, and <strong>open-source AI / LLMs</strong>, alongside <strong>Linux/Termux environments</strong>, <strong>Python scripting</strong>, and <strong>Android application development</strong>.
     </p>
@@ -176,65 +315,84 @@
     </div>
   </header>
 
-  <div class="grid">
+  <div class="grid" id="focus">
     <section class="card">
       <h2>Core Focus Areas</h2>
       <ul>
-        <li><strong>Cybersecurity:</strong> Network security, cloud security, and defensive system engineering.</li>
-        <li><strong>Open-Source AI &amp; LLMs:</strong> Local inference, LoRA/QLoRA fine-tuning workflows, and model behavior research.</li>
-        <li><strong>Systems &amp; Automation:</strong> Python scripting, Android development, and Linux/Termux environments.</li>
+        <li><strong>Cybersecurity:</strong> Network security, cloud security, and defensive system auditing.</li>
+        <li><strong>Open-Source AI &amp; LLMs:</strong> Local inference, LoRA/QLoRA fine-tuning workflows, and model evaluation.</li>
+        <li><strong>Systems &amp; Automation:</strong> Python scripting, Android application development, and Linux/Termux workflows.</li>
       </ul>
     </section>
 
-    <section class="card">
+    <section class="card" id="projects">
       <h2>Projects &amp; Open Source</h2>
       <ul>
         <li>
           <strong><a href="https://github.com/sakshamsharmanepal/termux-python-utils" target="_blank" rel="noopener">termux-python-utils</a>:</strong> Python environment diagnostics and utility scripts built for Termux and Linux setups.
         </li>
+        <li>
+          <strong><a href="https://github.com/sakshamsharmanepal" target="_blank" rel="noopener">GitHub (@sakshamsharmanepal)</a>:</strong> Open-source scripts, security utilities, and technical documentation.
+        </li>
       </ul>
     </section>
   </div>
 
-  <section class="card">
-    <h2>Writing &amp; Articles</h2>
+  <section class="card" id="writing">
+    <h2>Writing &amp; Technical Articles</h2>
+
     <h3>Hashnode (<a href="https://sakshamsharmanepal.hashnode.dev" target="_blank" rel="noopener">Security &amp; Dev Notes</a>)</h3>
-    <ul>
+    <ul class="article-list">
       <li>
         <a href="https://sakshamsharmanepal.hashnode.dev/running-open-source-llms-local-ai-tools-safely-on-linux-and-termux" target="_blank" rel="noopener">Running Open-Source LLMs &amp; Local AI Tools Safely on Linux and Termux</a>
+        <span class="article-meta">Hashnode • Local AI, Linux &amp; Termux</span>
       </li>
       <li>
         <a href="https://sakshamsharmanepal.hashnode.dev/sakshamsharmanepal-automating-android-termux-workflows-with-python-and-clean-scripting" target="_blank" rel="noopener">Automating Android &amp; Termux Workflows With Python and Clean Scripting</a>
+        <span class="article-meta">Hashnode • Python, Android &amp; Termux Automation</span>
       </li>
       <li>
         <a href="https://sakshamsharmanepal.hashnode.dev/fine-tuning-abliterating-open-source-llms-step-by-step-in-google-colab" target="_blank" rel="noopener">Fine-Tune &amp; Abliterate Open-Source LLMs Step-by-Step in Google Colab</a>
+        <span class="article-meta">Hashnode • Open-Source LLMs, QLoRA &amp; Google Colab</span>
       </li>
     </ul>
 
     <h3>DEV.to (<a href="https://dev.to/sakshamsharmanepal" target="_blank" rel="noopener">@sakshamsharmanepal</a>)</h3>
-    <ul>
+    <ul class="article-list">
       <li>
         <a href="https://dev.to/sakshamsharmanepal/essential-linux-networking-commands-for-cybersecurity-daily-troubleshooting-3ik2" target="_blank" rel="noopener">Essential Linux Networking Commands for Cybersecurity &amp; Daily Troubleshooting</a>
+        <span class="article-meta">DEV.to • Linux &amp; Network Security</span>
       </li>
       <li>
         <a href="https://dev.to/sakshamsharmanepal/checking-your-python-environment-in-termux-linux-with-termux-python-utils-1dj" target="_blank" rel="noopener">Checking Your Python Environment in Termux &amp; Linux with termux-python-utils</a>
+        <span class="article-meta">DEV.to • Python &amp; Termux Diagnostics</span>
       </li>
     </ul>
   </section>
 
-  <section class="card">
+  <section class="card" id="contact">
     <h2>Contact &amp; Official Profiles</h2>
-    <ul class="contact-list">
-      <li><strong>Primary Email:</strong> <a href="mailto:connect@sakshamsharma.work.gd">connect@sakshamsharma.work.gd</a></li>
-      <li><strong>Secondary Email:</strong> <a href="mailto:controlsaksham@gmail.com">controlsaksham@gmail.com</a></li>
-      <li><strong>Phone:</strong> <a href="tel:+9779847649312">+977-9847649312</a></li>
-    </ul>
-    <div class="links">
-      <a href="https://github.com/sakshamsharmanepal" target="_blank" rel="me noopener">GitHub (@sakshamsharmanepal)</a>
-      <a href="https://www.linkedin.com/in/sakshamsharmanepal" target="_blank" rel="me noopener">LinkedIn</a>
-      <a href="https://sakshamsharmanepal.hashnode.dev" target="_blank" rel="me noopener">Hashnode</a>
-      <a href="https://dev.to/sakshamsharmanepal" target="_blank" rel="me noopener">DEV.to</a>
-      <a href="https://x.com/sakshamsharmanp" target="_blank" rel="me noopener">X (@sakshamsharmanp)</a>
+    <div class="contact-grid">
+      <div class="contact-item">
+        <span class="contact-label">Primary Email</span>
+        <a href="mailto:connect@sakshamsharma.work.gd">connect@sakshamsharma.work.gd</a>
+      </div>
+      <div class="contact-item">
+        <span class="contact-label">Secondary Email</span>
+        <a href="mailto:controlsaksham@gmail.com">controlsaksham@gmail.com</a>
+      </div>
+      <div class="contact-item">
+        <span class="contact-label">Phone</span>
+        <a href="tel:+9779847649312">+977-9847649312</a>
+      </div>
+    </div>
+
+    <div class="social-pills">
+      <a class="pill" href="https://github.com/sakshamsharmanepal" target="_blank" rel="me noopener">GitHub (@sakshamsharmanepal)</a>
+      <a class="pill" href="https://www.linkedin.com/in/sakshamsharmanepal" target="_blank" rel="me noopener">LinkedIn</a>
+      <a class="pill" href="https://sakshamsharmanepal.hashnode.dev" target="_blank" rel="me noopener">Hashnode</a>
+      <a class="pill" href="https://dev.to/sakshamsharmanepal" target="_blank" rel="me noopener">DEV.to</a>
+      <a class="pill" href="https://x.com/sakshamsharmanp" target="_blank" rel="me noopener">X (@sakshamsharmanp)</a>
     </div>
   </section>
 
